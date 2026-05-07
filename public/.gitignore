@@ -1,9 +1,0 @@
-.next
-node_modules
-.turbo
-.vercel
-pnpm-lock.yaml
-*.log
-*.local
-/node_modules
-/.next

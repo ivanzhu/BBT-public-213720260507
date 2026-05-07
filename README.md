@@ -36,7 +36,10 @@ pnpm dev
 - 可部署至任意支持 Next.js 的平台（Vercel 等）。
 
 ## Docker 一键启动
+当前 Dockerfile 位于 repo 上一级目录，需在 repo 目录内指定 Dockerfile 路径构建：
+
 ```bash
-docker compose up
+docker build -f ../Dockerfile -t next-chatgpt-demo .
+docker run --rm -p 3000:3000 next-chatgpt-demo
 ```
 启动后访问 http://localhost:3000
